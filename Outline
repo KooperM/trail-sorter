@@ -1,0 +1,6 @@
+attributes = [title, length, elevation gain, average steepness, steepest 0.5 mile section,  starting coords, beauty rating]
+
+search by: length, elevation gain, average steepness, steepest section, name
+
+
+folder with all csv files
